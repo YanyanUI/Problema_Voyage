@@ -1,0 +1,50 @@
+#addForm{
+    background-color: rgba(170, 170, 170, 170);
+    border-radius: 10px;
+    border: solid black 1px;
+    padding: 10px;
+    margin: 5px;
+    width: 30%;
+    height: 80%;
+    font-family: Arial, sans-serif;
+    margin-top: 190px;
+    margin-left: 450px;
+}
+input{
+    height: 20px;
+    width: 50%;
+    background-color: rgba( 200, 200, 200, 200);
+    color: black;
+    margin: 10px;
+    text-align: left;
+
+}
+#addTask{
+    text-align: center;
+}
+button{
+    border: solid black 1px;
+    border-radius: 5px;
+    height: 30px;
+    width: 80px;
+    margin: 3px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    display: inline-block;
+}
+button:hover{
+    background-color: black;
+    color: white;
+}
+#task{
+    margin-left: 80px;
+}
+#due{
+    margin-left: 45px;
+}
+#add-Form-btn{
+    margin-left: 205px;
+}
+#cancel-btn{
+    margin-left: 15px;
+}
